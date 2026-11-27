@@ -1,0 +1,17 @@
+playwrigth
+
+node
+visual code
+
+instalar en ambiente: npm init playwright@latest
+ejecutar pruebas: npx playwright test
+ npx playwright show-report  (ver resultados)
+ 
+ para pruebasa: https://practicesoftwaretesting.com/
+ 
+ probar login: user customer@practicesoftwaretesting.com  p: welcome01
+               admin admin  p: welcome01
+			   
+			   //para ejecutar el que me interesa: npx playwright test tests/login.spec.ts
+			   
+			   
